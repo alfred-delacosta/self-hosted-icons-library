@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Guide Wiki">
+  <rect width="128" height="128" rx="16" fill="#1f3d2b"/>
+  <path fill="#f7f4ef" d="M28 28h52c10 0 18 8 18 18v56H46c-10 0-18-8-18-18V28zm16 16v48c0 2 1 4 4 4h40V46c0-2-1-4-4-4H44z"/>
+</svg>
